@@ -1,0 +1,68 @@
+---
+- name: Deploying Nginx Website with TLS
+  hosts: web
+  become: true
+  gather_facts: true
+  vars:
+    repo: "https://github.com/EbowB/restaurant-website-01.git"
+    folder: "/tmp/restaurant-website"
+    web_root: "/var/www/html"
+  tasks:
+    - name: Update API package cache
+      ansible.builtin.apt:
+        update_cache: true
+        cache_valid_time: 3600
+
+    - name: Install Nignx and git
+      ansible.builtin.apt:
+        name:
+          - nginx
+          - git
+        state: present
+
+    - name: Remove the default nginx .index
+      ansible.builtin.file:
+        path: "{{ web_root }}/index.nginx-debian.html"
+        state: absent
+
+    - name: Clone restaurant website repo
+      ansible.builtin.git:
+        repo: "{{ repo }}"
+        dest: "{{ folder }}"
+        version: main
+        update: true
+
+
+    - name: Find website files
+      ansible.builtin.find:
+        paths: "{{ folder }}"
+        file_type: file
+        recurse: false
+      register: website_files
+
+
+    - name: Deploy website file to nginx default directory
+      ansible.builtin.copy:
+        src: "{{ folder }}/"
+        dest: "{{ web_root }}/"
+        remote_src: true
+        owner: www-data
+        group: www-data
+        mode: preserve
+
+
+    - name: Start and enable nginx
+      ansible.builtin.service:
+        name: nginx
+        state: started
+        enabled: true
+
+
+    - name: Verify Nginx Configuration
+      ansible.builtin.command: nginx -t
+      changed_when: false
+
+    - name: Reload Nginx
+      ansible.builtin.service:
+        name: nginx
+        state: reloaded
