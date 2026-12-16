@@ -93,7 +93,7 @@ Both should return `200 OK` or a `301` redirect.
 
 | Problem | Fix |
 |---------|-----|
-| `'web_root' is undefined` | Add `web_root: "/var/www/html"` to `vars:` |
+| `'syntax errors` |indentation misconfigurations` faulty syntax fixed'|
 | Certbot validation fails | Check the DNS records and that port 80 is open |
 | `curl` can't connect on port 443 | Open port 443 in the security group and firewall |
 =======
@@ -110,8 +110,4 @@ Full project documentation is available on Notion:
 
 EbowB
 =======
-## Documentation
 
-Full project documentation is available on Notion:
-[Automated Nginx Web Server Deployment and SSL Configuration Using Ansible](https://app.notion.com/p/Automated-Nginx-Web-Server-Deployment-and-SSL-Configuration-Using-Ansible-438a08af91c38043b0c5ee0f4f8ca7e3)
->>>>>>> 21a3acf (Add README and AWS architecture diagram)
