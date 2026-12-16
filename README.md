@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ansible Nginx Web Server Automation
 
 Ansible playbooks that configure nginx web servers and secure them with free Let's Encrypt SSL certificates.
@@ -95,11 +96,22 @@ Both should return `200 OK` or a `301` redirect.
 | `'web_root' is undefined` | Add `web_root: "/var/www/html"` to `vars:` |
 | Certbot validation fails | Check the DNS records and that port 80 is open |
 | `curl` can't connect on port 443 | Open port 443 in the security group and firewall |
+=======
+
+## Documentation
+>>>>>>> 21a3acf (Add README and AWS architecture diagram)
 
 Full project documentation is available on Notion:
 [Automated Nginx Web Server Deployment and SSL Configuration Using Ansible](https://app.notion.com/p/Automated-Nginx-Web-Server-Deployment-and-SSL-Configuration-Using-Ansible-438a08af91c38043b0c5ee0f4f8ca7e3)
 
+<<<<<<< HEAD
 
 ## Author
 
 EbowB
+=======
+## Documentation
+
+Full project documentation is available on Notion:
+[Automated Nginx Web Server Deployment and SSL Configuration Using Ansible](https://app.notion.com/p/Automated-Nginx-Web-Server-Deployment-and-SSL-Configuration-Using-Ansible-438a08af91c38043b0c5ee0f4f8ca7e3)
+>>>>>>> 21a3acf (Add README and AWS architecture diagram)
