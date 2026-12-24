@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Ansible Nginx Web Server Automation
 
 Ansible playbooks that configure nginx web servers and secure them with free Let's Encrypt SSL certificates.
@@ -99,15 +98,11 @@ Both should return `200 OK` or a `301` redirect.
 =======
 
 ## Documentation
->>>>>>> 21a3acf (Add README and AWS architecture diagram)
 
 Full project documentation is available on Notion:
 [Automated Nginx Web Server Deployment and SSL Configuration Using Ansible](https://app.notion.com/p/Automated-Nginx-Web-Server-Deployment-and-SSL-Configuration-Using-Ansible-438a08af91c38043b0c5ee0f4f8ca7e3)
 
-<<<<<<< HEAD
-
 ## Author
 
-EbowB
-=======
+Ebow Biney
 
