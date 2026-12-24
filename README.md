@@ -37,8 +37,8 @@
 | Node | Role | Hostname | IP |
 | --- | --- | --- | --- |
 | master-01 | Ansible control node | master-01 | 3.133.79.207 |
-| web01 | nginx web server | web01.ebowb.online | 18.119.172.52 |
-| web02 | nginx web server | web02.ebowb.online | 3.148.232.45 |
+| node01 | nginx web server | web01.ebowb.online | 18.119.172.52 |
+| node02 | nginx web server | web02.ebowb.online | 3.148.232.45 |
 
 <img width="1908" height="313" alt="image" src="https://github.com/user-attachments/assets/8d31c932-acf3-41b6-88ef-156ae9c0f445" />
 
