@@ -59,7 +59,7 @@
 | nginx | Web server |
 | Certbot / Let's Encrypt | SSL certificates |
 | Namecheap | DNS |
-| AWS EC2 | Hosting [confirm] |
+| AWS EC2 | Hosting |
 | Git / GitHub | Version control |
 | VS Code (Remote-SSH) | Editing |
 
