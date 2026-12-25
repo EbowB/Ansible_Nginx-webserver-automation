@@ -3,8 +3,6 @@
 ## 1. Project Overview
 
 - Project name: Automated Nginx Web Server Deployment and SSL Configuration Using Ansible
-- Author: EbowB
-- GitHub repo: https://github.com/EbowB/Ansible_Nginx-webserver-automation
 - Status: Completed. All planned objectives were achieved.
 - Summary: Ansible automates nginx installation and Let’s Encrypt SSL setup on two webservers (nodes) from a single control node (master).
 
